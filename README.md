@@ -38,22 +38,6 @@ PortfolioAbstractFactory/
 
 The client depends only on the abstract factory and product interfaces, not on concrete types. Each factory ensures that all created products belong to the same family.
 
-```mermaid
-classDiagram
-    IAbstractFactory <|.. ConcreteFactory1
-    IAbstractFactory <|.. ConcreteFactory2
-    IAbstractProductA <|.. ConcreteProductA1
-    IAbstractProductA <|.. ConcreteProductA2
-    IAbstractProductB <|.. ConcreteProductB1
-    IAbstractProductB <|.. ConcreteProductB2
-    IAbstractFactory --> IAbstractProductA : CreateProductA
-    IAbstractFactory --> IAbstractProductB : CreateProductB
-    ConcreteFactory1 --> ConcreteProductA1
-    ConcreteFactory1 --> ConcreteProductB1
-    ConcreteFactory2 --> ConcreteProductA2
-    ConcreteFactory2 --> ConcreteProductB2
-```
-
 ## Requirements
 
 - [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
